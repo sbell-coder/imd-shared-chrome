@@ -85,6 +85,7 @@ export const moduleRegistry: Record<string, ModuleEntry> = {
       { group: 'Press Releases', label: 'Import', path: '/imd/pr/import' },
       { group: 'Press Releases', label: 'Extract', path: '/imd/pr/extract' },
       { group: 'Press Releases', label: 'Library', path: '/imd/pr/library' },
+      { group: 'Press Releases', label: 'Shorts Review', path: '/imd/pr/shorts' },
       { group: 'Press Releases', label: 'Companies', path: '/imd/pr/companies' },
       { group: 'Press Releases', label: 'Archive', path: '/imd/pr/archive' },
       { group: 'Magazine', label: 'Issue Builder', path: '/imd/pr/ed-board' },
